@@ -168,7 +168,7 @@ To adhere to the Open-Closed Principle (OCP), the XP award system was refactored
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-repo/devforge.git
+    git clone https://github.com/forq-forq/devforge-platform.git
     cd devforge
     ```
 
