@@ -2,9 +2,6 @@
 
 Educational LMS web application for learning algorithms and data structures with interactive courses, quizzes, in-browser Java code execution, gamification, and AI-assisted code feedback.
 
-- **Live Demo:** https://devforge-platform.onrender.com
-- **Repository:** https://github.com/forq-forq-forq/devforge-platform
-
 ## Architecture
 
 Monolithic layered Spring Boot application structured by domain module.
